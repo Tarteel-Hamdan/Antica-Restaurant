@@ -1,0 +1,146 @@
+@import url('home.css');
+
+/*  تنسيق قسم القائمة */
+.menu {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #f8f8f8;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+/*  عنوان القائمة */
+.menu h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/*  تنسيق عناصر القائمة */
+.menu-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+
+/*  تنسيق كل عنصر */
+.menu-item {
+    background: rgb(212, 99, 99);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(101, 7, 7, 0.1);
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+/* تأثير عند التحريك */
+.menu-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/*  تحسين حجم الصور داخل القائمة */
+.menu-item img {
+    max-width: 100%;
+    width: 150px; /* حجم مناسب للشاشات الكبيرة */
+    height: auto;
+    border-radius: 10px;
+    display: block;
+    margin: auto;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/*  تنسيق النصوص داخل العناصر */
+.menu-item p {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+    color: white;
+    background-color: rgba(195, 70, 70, 0.8);
+    padding: 5px 10px;
+    border-radius: 5px;
+    display: inline-block;
+    font-family: 'Arial', sans-serif;
+}
+
+/*  تحسين استجابة التصميم */
+@media (max-width: 768px) {
+    .menu-items {
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); 
+        gap: 15px;
+    }
+
+    .menu-item img {
+        width: 100px; /* تصغير الصور لتناسب الشاشات الصغيرة */
+    }
+
+    .menu-item {
+        padding: 15px;
+    }
+}
+
+/*  تحسين التخطيط للأجهزة اللوحية */
+@media screen and (max-width: 1024px) {
+    .container {
+        width: 90%;
+    }
+    /* تحسين تنسيق النصوص والتباعد */
+    .menu-item p {
+        font-size: 16px;
+        line-height: 1.6;  /* تحسين التباعد بين الأسطر */
+        text-align: center;
+        padding: 8px 12px;
+    }
+
+    .menu h2 {
+        font-size: 28px;
+        font-weight: bold;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    /* تحسين تباعد العناصر */
+    .menu-items {
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .menu-item {
+        padding: 15px;
+    }
+}
+
+/*  تحسين التخطيط للهواتف */
+@media screen and (max-width: 768px) {
+    .container {
+        width: 95%;
+        padding: 10px;
+    }
+
+    .menu h2 {
+        font-size: 28px;
+    }
+}
+
+/*  منع التمرير الأفقي */
+body {
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+}
+@media (max-width: 768px){
+    .hero{
+        text-align: center;
+        padding: 20px;
+    }
+    .hero img{
+        width: 100%;
+        height: auto;
+    }
+    nav ul{
+        flex-direction: column;
+        text-align: center;
+    }
+}

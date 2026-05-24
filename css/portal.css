@@ -1,0 +1,49 @@
+.portal {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #ac0606, #c14444, #f7d9d9);
+    color: white;
+  }
+  
+  .portal h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+  }
+  
+  .portal p {
+    font-size: 20px;
+    margin-bottom: 30px;
+  }
+  
+  .portal-images {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 30px;
+  }
+  
+  .portal-images img {
+    max-width: 200px;
+    border-radius: 10px;
+    border: 4px solid white;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+    transition: transform 0.3s ease;
+  }
+  
+  .portal-images img:hover {
+    transform: scale(1.05);
+  }
+  
+  .return-link {
+    font-size: 18px;
+  }
+  
+  .return-link a {
+    color: rgba(84, 2, 2, 0.997);
+    text-decoration: underline;
+  }
+  .return-link a:hover {
+    color: #ffd700;
+    text-decoration: underline;
+  }

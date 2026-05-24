@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Payment - Antika Restaurant</title>
+  <link rel="stylesheet" href="../css/payment.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>Antika Restaurant</h1>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="drinks.html">Drinks</a></li>
+        <li><a href="appetizers.html">Appetizers</a></li>
+        <li><a href="meals.html">Meals</a></li>
+        <li><a href="desserts.html">Desserts</a></li>
+        <li><a href="order.html">Order</a></li>
+        <li><a href="payment.html">Pay-ment</a></li>
+        <li><a href="thank.html">Thank</a></li>
+        <li><a href="portal.html">Portal</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="payment">
+    <h2>Payment Options</h2>
+
+    <div class="section">
+      <label>Where would you like to eat?</label>
+      <select>
+        <option>Dine-in</option>
+        <option>Takeaway</option>
+      </select>
+    </div>
+
+    <div class="section">
+      <label>Payment Method:</label>
+      <select id="payment-method" onchange="togglePaymentFields()">
+        <option value="cash">Cash</option>
+        <option value="card">Card</option>
+      </select>
+    </div>
+
+    <form class="payment-form">
+      <div class="section" id="cash-section">
+        <label for="cash-amount">Amount (Cash):</label>
+        <input type="number" id="cash-amount" name="cash-amount" placeholder="Enter amount">
+      </div>
+
+      <div id="card-section" style="display: none;">
+        <div class="section">
+          <label for="card-number">Card Number:</label>
+          <input type="text" id="card-number" name="card-number" placeholder="**** **** **** ****">
+        </div>
+        <div class="section">
+          <label for="card-name">Cardholder Name:</label>
+          <input type="text" id="card-name" name="card-name" placeholder="Your name">
+        </div>
+        <div class="section">
+          <label for="card-amount">Amount:</label>
+          <input type="number" id="card-amount" name="card-amount" placeholder="Enter amount">
+        </div>
+      </div>
+
+      <a href="thank.html" class="button">Pay Now</a>
+    </form>
+  </section>
+
+  <script>
+    function togglePaymentFields() {
+      const method = document.getElementById("payment-method").value;
+      document.getElementById("cash-section").style.display = method === "cash" ? "block" : "none";
+      document.getElementById("card-section").style.display = method === "card" ? "block" : "none";
+    }
+  </script>
+</body>
+</html>
